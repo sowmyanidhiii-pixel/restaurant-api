@@ -13,6 +13,6 @@ mongoose
     console.log("DB connection failed", err);
   });
 
-app.listen(process.env.PORT_NO, () => {
-  console.log("Server is running on port no ", process.env.PORT_NO);
+app.listen(process.env.PORT || process.env.PORT_NO, () => {
+  console.log("Server is running");
 });
